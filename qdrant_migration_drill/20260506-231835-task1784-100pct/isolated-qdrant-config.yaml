@@ -1,0 +1,9 @@
+log_level: INFO
+storage:
+  storage_path: C:/AI_STATION/projects/native_desktop/qdrant_migration_drill/20260506-231835-task1784-100pct/isolated_storage
+  snapshots_path: C:/AI_STATION/projects/native_desktop/qdrant_migration_drill/20260506-231835-task1784-100pct/isolated_qdrant_snapshots
+service:
+  host: 127.0.0.1
+  http_port: 6337
+  grpc_port: 6338
+  enable_cors: true

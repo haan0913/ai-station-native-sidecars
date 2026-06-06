@@ -1,0 +1,12 @@
+﻿# AI_STATION native-only Qdrant sidecar config.
+# Task 188 provisions the artifact/config/storage only; provider cutover happens in Task 189.
+log_level: INFO
+storage:
+  storage_path: "C:/AI_STATION/projects/native_desktop/qdrant_sidecar/storage"
+  snapshots_path: "C:/AI_STATION/projects/native_desktop/qdrant_sidecar/snapshots"
+service:
+  host: 127.0.0.1
+  http_port: 6333
+  grpc_port: 6334
+  enable_cors: true
+
